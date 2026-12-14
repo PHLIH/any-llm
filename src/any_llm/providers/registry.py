@@ -220,6 +220,14 @@ PROVIDER_REGISTRY: dict[str, OpenAICompatibleProviderConfig] = {
         supports_embedding=True,
         supports_moderation=True,
     ),
+    "rapidmlx": OpenAICompatibleProviderConfig(
+        name="rapidmlx",
+        api_base="http://127.0.0.1:8000/v1",
+        env_api_key_name="RAPIDMLX_API_KEY",
+        env_api_base_name="RAPIDMLX_API_BASE",
+        provider_documentation_url="https://github.com/raullenchai/Rapid-MLX",
+        api_key_optional=True,
+    ),
     "telnyx": OpenAICompatibleProviderConfig(
         name="telnyx",
         api_base="https://api.telnyx.com/v2/ai",
